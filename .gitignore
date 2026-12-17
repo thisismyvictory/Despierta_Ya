@@ -1,0 +1,33 @@
+# Credenciales, firmas y secretos
+*.jks
+*.keystore
+*.p12
+keystore.properties
+.env
+*.env
+google-services.json
+local.properties
+
+# Archivos de compilación y caché
+build/
+app/build/
+.gradle/
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# IDEs y sistema operativo
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporales, logs y backups
+*.log
+*.tmp
+*.bak
